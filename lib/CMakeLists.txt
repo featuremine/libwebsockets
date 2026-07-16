@@ -246,7 +246,7 @@ if (LWS_WITH_STATIC)
 	target_compile_definitions(websockets PRIVATE LWS_BUILDING_STATIC)
 	target_include_directories(websockets PUBLIC
 		$<BUILD_INTERFACE:${LWS_PUBLIC_INCLUDES}>
-    	$<INSTALL_INTERFACE:include>
+		$<INSTALL_INTERFACE:include>
 	)
 	set(LWS_PUBLIC_INCLUDES ${LWS_PUBLIC_INCLUDES} PARENT_SCOPE)
 
@@ -277,7 +277,7 @@ if (LWS_WITH_SHARED)
 	target_compile_definitions(websockets_shared PRIVATE LWS_BUILDING_SHARED)
 	target_include_directories(websockets_shared PUBLIC
 		$<BUILD_INTERFACE:${LWS_PUBLIC_INCLUDES}>
-    	$<INSTALL_INTERFACE:include>
+		$<INSTALL_INTERFACE:include>
 	)
 	set(LWS_PUBLIC_INCLUDES ${LWS_PUBLIC_INCLUDES} PARENT_SCOPE)
 
